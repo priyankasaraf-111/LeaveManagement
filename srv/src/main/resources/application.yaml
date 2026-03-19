@@ -1,7 +1,34 @@
-
 ---
 spring:
   config.activate.on-profile: default
   sql.init.platform: h2
+
 cds:
   data-source.auto-config.enabled: false
+
+  security:
+    mock:
+      enabled: true
+      users:
+        john:
+          password: john
+          roles:
+            - Employee
+          attributes:
+            email:
+              - john@company.com
+        alice:
+          password: alice
+          roles:
+            - Employee
+          attributes:
+            email:
+              - alice@company.com
+        bob:
+          password: bob
+          roles:
+            - Manager
+          attributes:
+            email:
+              - bob@company.com
+

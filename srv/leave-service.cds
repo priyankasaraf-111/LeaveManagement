@@ -3,6 +3,7 @@ using { my.leave } from '../db/schema';
 // ── Employee Service (with draft: Create / Edit / Delete / Save) ──
 service EmployeeService {
 
+    @readonly
     entity Employees
         as projection on leave.Employees;
 
@@ -28,10 +29,13 @@ annotate EmployeeService.LeaveRequests with {
                   ]
               };
 }
-
+annotate EmployeeService.LeaveRequests with {
+    employee @UI.Hidden;
+};
 // ── Manager Service (no draft: Approve / Reject only) ─────────────
 service ManagerService {
 
+    @readonly
     entity Employees
         as projection on leave.Employees;
 
