@@ -1,0 +1,48 @@
+   _________    ____         __
+  / ____/   |  / __ \       / /___ __   ______ _
+ / /   / /| | / /_/ /  __  / / __ `/ | / / __ `/
+/ /___/ ___ |/ ____/  / /_/ / /_/ /| |/ / /_/ /
+\____/_/  |_/_/       \____/\__,_/ |___/\__,_/      4.8.0
+
+Powered by Spring Boot 3.5.11
+
+2026-03-19T16:24:45.682+05:30  INFO 11509 --- [           main] c.sap.cap.leave_management.Application   : Starting Application using Java 25.0.2 with PID 11509 (/Users/i750416/leave/leave-management-system/srv/target/leave-management-exec.jar started by i750416 in /Users/i750416/leave/leave-management-system/srv)
+2026-03-19T16:24:45.684+05:30  INFO 11509 --- [           main] c.sap.cap.leave_management.Application   : No active profile set, falling back to 1 default profile: "default"
+2026-03-19T16:24:46.030+05:30  WARN 11509 --- [           main] c.s.c.s.i.r.CdsRuntimeConfigurerImpl     : Initialized empty CDS model, because default CDS model could not be loaded
+2026-03-19T16:24:46.044+05:30  INFO 11509 --- [           main] c.s.c.services.impl.ServiceCatalogImpl   : Registered service OutboxService$InMemory
+2026-03-19T16:24:46.046+05:30  INFO 11509 --- [           main] c.s.c.services.impl.ServiceCatalogImpl   : Registered service ApplicationLifecycleService$Default
+2026-03-19T16:24:46.047+05:30  INFO 11509 --- [           main] c.s.c.services.impl.ServiceCatalogImpl   : Registered service AuthorizationService$Default
+2026-03-19T16:24:46.048+05:30  INFO 11509 --- [           main] c.s.c.services.impl.ServiceCatalogImpl   : Registered service TenantProviderService$Default
+2026-03-19T16:24:46.049+05:30  INFO 11509 --- [           main] c.s.c.services.impl.ServiceCatalogImpl   : Registered service DeploymentService$Default
+2026-03-19T16:24:46.053+05:30  INFO 11509 --- [           main] c.s.c.services.impl.ServiceCatalogImpl   : Registered service AuditLogService$Default
+2026-03-19T16:24:46.341+05:30  INFO 11509 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-19T16:24:46.347+05:30  INFO 11509 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-19T16:24:46.347+05:30  INFO 11509 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-19T16:24:46.359+05:30  INFO 11509 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-19T16:24:46.360+05:30  INFO 11509 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 642 ms
+2026-03-19T16:24:46.440+05:30  INFO 11509 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-19T16:24:46.547+05:30  INFO 11509 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:79c372fe-71bf-40ae-b1df-a2ead0744a71 user=SA
+2026-03-19T16:24:46.548+05:30  INFO 11509 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-19T16:24:46.561+05:30  INFO 11509 --- [           main] c.s.c.services.impl.ServiceCatalogImpl   : Registered service PersistenceService$Default
+2026-03-19T16:24:46.569+05:30  INFO 11509 --- [           main] c.s.c.f.s.c.adapter.AdapterBeanFactory   : Servlet CdsODataV4Servlet mapped to /odata/v4
+2026-03-19T16:24:46.575+05:30  INFO 11509 --- [           main] c.s.c.f.s.c.adapter.AdapterBeanFactory   : Servlet IndexPageServlet mapped to /
+2026-03-19T16:24:46.576+05:30  INFO 11509 --- [           main] c.s.c.f.s.c.adapter.AdapterBeanFactory   : Servlet CdsFioriPreviewServlet mapped to /$fiori-preview
+2026-03-19T16:24:46.779+05:30  WARN 11509 --- [           main] c.s.c.s.i.h.HandlerRegistryTools         : Failed to register handler method 'public void com.sap.cap.leave_management.handlers.LeaveServiceHandler.validateLeaveRequestOnUpdate(cds.gen.employeeservice.LeaveRequests)': Could not find any matching service.
+2026-03-19T16:24:46.779+05:30  WARN 11509 --- [           main] c.s.c.s.i.h.HandlerRegistryTools         : Failed to register handler method 'public void com.sap.cap.leave_management.handlers.LeaveServiceHandler.validateLeaveRequestOnCreate(cds.gen.employeeservice.LeaveRequests)': Could not find any matching service.
+2026-03-19T16:24:46.780+05:30  INFO 11509 --- [           main] c.s.c.s.impl.runtime.CdsRuntimeImpl      : Registered handler class com.sap.cap.leave_management.handlers.LeaveServiceHandler
+2026-03-19T16:24:46.780+05:30  WARN 11509 --- [           main] c.s.c.s.i.h.HandlerRegistryTools         : Failed to register handler method 'public void com.sap.cap.leave_management.handlers.ManagerServiceHandler.onReject(cds.gen.managerservice.LeaveRequestsRejectLeaveContext)': Could not find any matching service.
+2026-03-19T16:24:46.780+05:30  WARN 11509 --- [           main] c.s.c.s.i.h.HandlerRegistryTools         : Failed to register handler method 'public void com.sap.cap.leave_management.handlers.ManagerServiceHandler.onApprove(cds.gen.managerservice.LeaveRequestsApproveContext)': Could not find any matching service.
+2026-03-19T16:24:46.780+05:30  INFO 11509 --- [           main] c.s.c.s.impl.runtime.CdsRuntimeImpl      : Registered handler class com.sap.cap.leave_management.handlers.ManagerServiceHandler
+2026-03-19T16:24:46.794+05:30  INFO 11509 --- [           main] .s.c.a.o.v.m.p.EdmxProviderConfiguration : Initialized Default EDMX V4 Provider
+2026-03-19T16:24:46.795+05:30  INFO 11509 --- [           main] .s.c.a.o.v.m.p.EdmxProviderConfiguration : Initialized Default EDMX I18n Provider
+2026-03-19T16:24:46.821+05:30  INFO 11509 --- [           main] c.sap.cds.services.impl.utils.BuildInfo  : git.commit.id: 9c354131217588e449be477ff8f4f6b1f780165b
+2026-03-19T16:24:46.821+05:30  INFO 11509 --- [           main] c.sap.cds.services.impl.utils.BuildInfo  : maven.version: 4.8.0
+2026-03-19T16:24:46.838+05:30  WARN 11509 --- [           main] c.s.c.s.impl.persistence.CsvDataLoader   : Can't find an entity 'my.leave.LeaveTypes' matching CSV file '../db/data/my.leave-LeaveTypes.csv'.
+2026-03-19T16:24:46.839+05:30  WARN 11509 --- [           main] c.s.c.s.impl.persistence.CsvDataLoader   : Can't find an entity 'my.leave.Employees' matching CSV file '../db/data/my.leave-Employees.csv'.
+2026-03-19T16:24:46.839+05:30  WARN 11509 --- [           main] c.s.c.s.impl.persistence.CsvDataLoader   : Can't find an entity 'my.leave.LeaveRequests' matching CSV file '../db/data/my.leave-LeaveRequests.csv'.
+2026-03-19T16:24:46.897+05:30  INFO 11509 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-03-19T16:24:46.898+05:30  INFO 11509 --- [           main] f.s.c.r.IndexPageLinkLoggerConfiguration : CAP Index Page served at http://localhost:8080/
+2026-03-19T16:24:46.911+05:30  INFO 11509 --- [           main] c.sap.cap.leave_management.Application   : Started Application in 1.435 seconds (process running for 1.701)
+2026-03-19T16:25:13.590+05:30  INFO 11509 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-19T16:25:13.590+05:30  INFO 11509 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-19T16:25:13.591+05:30  INFO 11509 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
